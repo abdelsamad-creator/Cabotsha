@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>كابوتشا – منيو</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap">
+<style>
+:root{--bg:#f6f5ee;--card:#fff;--ink:#23301a;--mut:#6d7860;--g:#5d7d1f;--g2:#3f5a12;--y:#f3d321;--line:#dfe3d2;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#161c10;--card:#1f2818;--ink:#eef2e4;--mut:#a3ae94;--g:#8db536;--g2:#2c3d0d;--line:#323f27}}
+*{box-sizing:border-box}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Cairo,system-ui,sans-serif;padding-bottom:90px}
+header{background:var(--g2);color:#fff;padding:18px 16px 12px;text-align:center}
+header h1{margin:0;font-size:28px;font-weight:800}
+header p{margin:2px 0 10px;color:var(--y);font-size:14px}
+.tel{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:0 0 12px}
+.tel a{color:var(--y);font-weight:800;font-size:19px;text-decoration:none;direction:ltr;border:1px solid rgba(243,211,33,.5);border-radius:20px;padding:3px 14px}
+#lang{background:var(--y);color:#2b3300;border:0;border-radius:20px;padding:6px 16px;font:600 14px Cairo,sans-serif;cursor:pointer}
+nav{position:sticky;top:0;z-index:5;background:var(--g);display:flex;gap:6px;overflow-x:auto;padding:8px 10px;scrollbar-width:none}
+nav button{flex:none;background:rgba(255,255,255,.16);color:#fff;border:0;border-radius:16px;padding:6px 13px;font:600 14px Cairo,sans-serif;cursor:pointer}
+nav button:focus-visible,#lang:focus-visible,.sz:focus-visible,.add:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+main{max-width:720px;margin:0 auto;padding:0 12px}
+section h2{margin:26px 0 8px;font-size:21px;color:var(--g);border-inline-start:5px solid var(--y);padding-inline-start:9px}
+.it{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:7px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.it b{font-weight:600}
+.opts{display:flex;gap:5px;flex-wrap:wrap}
+.sz,.add{background:var(--g2);color:#fff;border:0;border-radius:8px;padding:6px 10px;font:600 13px Cairo,sans-serif;cursor:pointer}
+.sz small{display:block;opacity:.7;font-size:11px}
+.sz:active,.add:active{transform:scale(.94)}
+.note{color:var(--mut);font-size:13px;margin:2px 2px 8px}
+#bar{position:fixed;inset:auto 0 0 0;background:var(--g2);color:#fff;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));display:flex;justify-content:space-between;align-items:center;z-index:8}
+#bar button{background:var(--y);color:#2b3300;border:0;border-radius:12px;padding:9px 18px;font:800 15px Cairo,sans-serif;cursor:pointer}
+#sheet{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:9;display:none;align-items:flex-end}
+#sheet.on{display:flex}
+#box{background:var(--bg);width:100%;max-width:720px;margin:0 auto;max-height:85%;overflow:auto;border-radius:18px 18px 0 0;padding:16px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}
+.q{display:flex;align-items:center;gap:8px}
+.q button{width:28px;height:28px;border-radius:50%;border:1px solid var(--g);background:none;color:var(--g);font-size:17px;cursor:pointer}
+.tot{display:flex;justify-content:space-between;font-weight:800;font-size:18px;margin:12px 0}
+#send{display:block;width:100%;background:#25a244;color:#fff;border:0;border-radius:12px;padding:13px;font:800 16px Cairo,sans-serif;cursor:pointer}
+select{width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:600 15px Cairo,sans-serif}
+.lb{display:block;font-weight:600;font-size:14px;margin-top:10px}
+#send{text-align:center;text-decoration:none}
+#clr{background:none;border:0;color:var(--mut);font:600 13px Cairo,sans-serif;margin-top:8px;cursor:pointer}
+input{width:100%;padding:9px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:400 14px Cairo,sans-serif;margin-top:8px}
+header{background:radial-gradient(circle at 80% 0,#7da02b 0,transparent 45%),linear-gradient(160deg,#3f5a12,#2b3d0a);border-radius:0 0 28px 28px;padding:24px 16px 18px;box-shadow:0 8px 24px rgba(0,0,0,.18);color:#fff}
+header h1{font-size:38px;text-shadow:0 2px 0 rgba(0,0,0,.25)}
+header h1::before{content:"👑";display:block;font-size:26px}
+nav{background:var(--bg);border-bottom:1px solid var(--line);padding:10px}
+nav button{background:var(--card);color:var(--g);border:1px solid var(--line);box-shadow:0 1px 3px rgba(0,0,0,.06);transition:.15s}
+nav button:hover{background:var(--g);color:#fff}
+section h2{font-size:22px;background:linear-gradient(90deg,transparent,rgba(93,125,31,.14));padding:6px 10px;border-radius:8px}
+.it{border:0;border-radius:14px;box-shadow:0 2px 8px rgba(40,60,10,.1);padding:12px 14px;transition:transform .15s}
+.it:hover{transform:translateY(-1px)}
+.sz,.add{position:relative;background:linear-gradient(180deg,#6c8f1f,#3f5a12);border-radius:10px;box-shadow:0 2px 4px rgba(0,0,0,.2);color:#fff}
+.sz{min-width:50px}
+.bd{position:absolute;top:-8px;inset-inline-end:-6px;background:var(--y);color:#2b3300;font:800 11px Cairo,sans-serif;min-width:19px;height:19px;border-radius:10px;display:grid;place-items:center;font-style:normal;padding:0 4px}
+#bar{border-radius:18px 18px 0 0;box-shadow:0 -4px 16px rgba(0,0,0,.25)}
+#box{border-radius:22px 22px 0 0}
+.qn{width:56px;text-align:center;padding:5px;margin:0;font-weight:800;font-size:16px}
+.q button{width:34px;height:34px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+<h1 data-t="كابوتشا|Kabotsha">كابوتشا</h1>
+<p data-t="ملك الميكس – سمسطا، شارع عمارة الفردوس|King of Mix – Smasta, Al-Ferdous Bldg St.">ملك الميكس – سمسطا، شارع عمارة الفردوس</p>
+<div class="tel"><a href="tel:+201212151299">012 12 15 12 99</a><a href="tel:+201151519953">011 51 51 99 53</a></div>
+<button id="lang">English</button>
+</header>
+<nav id="nav"></nav>
+<main id="menu"></main>
+<div id="bar"><span id="cnt"></span><button id="open"></button></div>
+<div id="sheet"><div id="box"></div></div>
+<script>
+var PHONE="201281090433",L="ar",cart={},UI={
+cart:["عرض الطلب","View order"],empty:["السلة فاضية","Your cart is empty"],total:["الإجمالي","Total"],send:["ابعت الطلب على واتساب","Send order on WhatsApp"],clr:["مسح الكل","Clear all"],items:["صنف","items"],cur:["ج","EGP"],name:["اسمك","Your name"],addr:["العنوان بالتفصيل","Full address"],ph:["رقم التواصل","Contact number"],hello:["طلب جديد من المنيو","New order from the menu"],close:["إغلاق","Close"],dlv:["توصيل","Delivery"],zone:["منطقة التوصيل","Delivery area"]};
+var Z5=["P","F","L","M","S"],Z4=["P","F","L","M"];
+var C=[
+["pizza","بيتزا","Pizza",Z5,[["مارجريتا",150,125,95,85,75],["ميكس جبن",155,135,105,95,85],["خضروات أو مشروم",155,130,100,90,80],["برجر لحمة",155,130,110,95,85],["هوت دوج",155,130,110,95,85],["سجق",160,145,120,100,85],["بسطرمة",170,150,130,120,100],["سجق كيري",160,140,110,100,90],["لحمة مفرومة",165,145,120,100,90],["دوينر كباب",170,150,130,120,100],["سلامي بقري",165,145,120,100,90],["صدور فراخ",165,145,120,100,90],["تشيكن رانش",180,150,130,120,100],["تشيكن باربكيو",175,145,125,115,95],["ميكس فراخ",180,150,130,120,100],["استربس فريش",170,150,120,100,90],["شيش طاووق",170,150,120,100,90],["كرسبي أو زنجر",170,150,120,100,90],["تونه",170,150,110,100,90]]],
+["pzx","إضافات البيتزا","Pizza extras",Z5,[["إضافة موتزاريلا",65,55,45,35,25],["إضافة رومي",65,55,45,35,25],["إضافة كيري",65,55,45,35,25],["إضافة فراخ",70,60,50,40,30],["إضافة لحوم",70,60,50,40,30],["إضافة أي صوص",20,20,20,20,20],["إضافة استافت كرست",65,55,45,35,25]]],
+["sand","سندوتشات","Sandwiches",0,[["هوت دوج",60],["فاهيتا فراخ",80],["شاورما فراخ",70],["سجق",70],["ميكسكانو",80],["استربس",70]]],
+["mix","ميكس السندوتشات","Mix sandwiches",0,[["برجر سنجل",60],["استربس سنجل",70],["جوسي لوسي",100],["سموك كرانش",110],["دوبل بيج زنجر",120],["دوبل بيف تيستي",120],["دوبل مولوتوف",150]]],
+["meals","وجبات","Meals",0,[["بروست ٢ قطعة",120],["بروست ٣ قطع",170],["بروست ٤ قطع",220],["بروست ٦ قطع",330],["بروست ٨ قطع",420],["لايت استربس ٤ قطع",100],["لايت استربس ٦ قطع",140],["وجبة كابوتشا",120],["وجبة القاضية",130],["وجبة الانبساط",105]]],
+["pasta","مكرونات","Pasta",0,[["ألفريدو",80],["تشيكن ألفريدو",95],["نجرسكو",90],["نجرسكو ميكس تشيكن",100],["سجق مدخن",90],["ميكس لحوم",100],["بشاميل",90]]],
+["crm","كريب لحوم","Meat crepe",0,[["كريب برجر",60],["كريب لحمة مفرومة",80],["كريب سوسيس",60],["كريب سلامي بقري",85],["كريب بسطرمة",95],["كريب دونر كباب",95],["كريب سجق اسكندراني",80]]],
+["crc","كريب فراخ","Chicken crepe",0,[["كريب شاورما فراخ",80],["كريب فاهيتا فراخ",90],["كريب استربس",80],["كريب زنجر",80],["كريب زنجر أو استربس فريش",90],["كريب بانيه",60],["كريب كوردن بلو",80],["كريب كرسبي",90],["كريب شيش طاووق",90]]],
+["crch","كريب جبن","Cheese crepe",0,[["كريب رومي",65],["كريب موتزاريلا",65],["كريب ميكس جبن",80],["كريب شيدر",70],["كريب كيري",75],["كريب بطاطس",50],["كريب بطاطس موتزاريلا",70],["كريب مشروم",60]]],
+["crmix","كريب الميكسات","Mix crepe",0,[["بيج كابوتشا",120,"كابوتشا + موتزاريلا + برجر فريش + دينر كباب + صوص تكساس + صوص ١٠٠٠ جزيرة"],["ميكس كابوتشا",140,"كابوتشا + دوبل فطيرة + ميكس فراخ + ميكس لحوم + ميكس جبن + ميكس صوصات + بطاطس"],["سوبر كرانش",110,"كابوتشا + موتزاريلا + كرانش فريش + رومي مدخن + صوص رانش + صوص ١٠٠٠ جزيرة"],["ميكس لحوم",120,"كابوتشا + برجر فريش + سجق + بيف بيكون + دينر كباب + موتزاريلا + صوص تكساس + ١٠٠٠ جزيرة"],["ميكس تشيكن",120,"كابوتشا + شيش طاووق + استربس + موتزاريلا + رومي مدخن + كرسبي + صوص رانش + ١٠٠٠ جزيرة"],["ميكس مدخن",130,"كابوتشا + موتزاريلا + شيش طاووق + رومي مدخن + سجق + بيف بيكون + صوص تكساس + ١٠٠٠ جزيرة"]]],
+["crs","كريب الحلو","Sweet crepe",0,[["كريب نوتيلا",60],["كريب نوتيلا قطع",70],["كريب لوتس",70],["كريب وايت دارك",70],["كريب نوتيلا وايت",60],["كريب ملوكي كابوتشا",120,"أبيض ⅓ + أسود ⅓ + لوتس ⅓ + فواكهة + هوهوز + أوريو + مكسرات"]]],
+["crx","إضافات كريب","Crepe extras",0,[["إضافة موتزاريلا",20],["إضافة رومي",20],["إضافة فراخ",30],["إضافة لحوم",30],["إضافة صوصات",20],["إضافة بطاطس",20],["إضافة مشروم",20]]],
+["haw","حواوشي إسكندراني","Alexandrian hawawshi",0,[["حواوشي لحمة",65],["حواوشي فراخ",80],["حواوشي سجق",75]],"إضافة وش بيتزا ٢٠ جنيه|Add a pizza top for 20 EGP"],
+["sar","الصاروخ","Sarookh",0,[["ميكس تشيكن",110],["ميكس لحوم",110],["ميكس جبن",105],["ميكس كابوتشا",200,"شاورما + استربس + سجق مدخن + رومي مدخن + بيف بيكون + بسطرمة + صوص تكساس"]]],
+["fat","فطير حادق","Savory feteer",Z4,[["عشاق الجبن",180,150,130,110],["لحمة مفرومة",200,160,130,115],["سجق كيري",190,155,135,115],["سجق اسكندراني",180,150,130,110],["بسطرمة",205,170,140,120],["بسطرمة كيري",210,170,145,125],["صدور فراخ",200,160,140,120],["ميكس فراخ",210,180,150,130],["تشيكن رانش",210,165,145,125],["تشيكن باربكيو",205,165,145,125],["ميكس لحوم",210,180,150,130],["سوبر سوبريم",200,170,140,120],["تونه",220,190,160,130]]],
+["fats","فطير حلو","Sweet feteer",0,[["سكر سادة",80],["بغاشة",80],["نوتيلا",100],["نوتيلا فواكهة",130],["قشطة وعسل",110],["كاسترد",100],["وايت",100],["لوتس",100]]],
+["app","المقبلات","Sides",0,[["باكيت بطاطس صغير",15],["باكيت بطاطس كبير",25],["باكيت موتزاريلا استيك",45],["باكيت حلقات بصل",40],["تشيكن فرايز شيدر",45],["تشيكن فرايز موتزاريلا",40],["تشيكن فرايز هالبينو",50],["دوينر فرايز هالبينو",70],["ريزو كابوتشا",80],["ريزو استربس",60],["ريزو شاورما",60],["طبق أرز بسمتي",25],["كول سلو",10],["تومية",10]]],
+["sauce","نيو صوص","New sauces",0,[["تكساس",20],["رانش",20],["١٠٠٠ جزيرة",20],["باربكيو",20],["فاير",20]]]
+];
+var DZ=[["استلام من المحل","Pickup",0],["سمسطا","Smasta",10],["الشنطور","El-Shantour",20]],zi=0;
+var nm="",ad="",ph="";
+var $=function(i){return document.getElementById(i)};
+function t(a){return a[L=="ar"?0:1]}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function render(){
+ document.documentElement.lang=L;document.documentElement.dir=L=="ar"?"rtl":"ltr";
+ $("lang").textContent=L=="ar"?"English":"عربي";
+ document.querySelectorAll("[data-t]").forEach(function(e){e.textContent=e.dataset.t.split("|")[L=="ar"?0:1]});
+ $("nav").innerHTML=C.map(function(c){return '<button data-go="'+c[0]+'">'+(L=="ar"?c[1]:c[2])+'</button>'}).join("");
+ $("menu").innerHTML=C.map(function(c){
+  var h='<section id="s-'+c[0]+'"><h2>'+(L=="ar"?c[1]:c[2])+'</h2>';
+  if(c[5])h+='<p class="note">'+c[5].split("|")[L=="ar"?0:1]+'</p>';
+  c[4].forEach(function(it,ix){
+   var name=it[0],ing=typeof it[2]=="string"?it[2]:"",pr=it.slice(1).filter(function(x){return typeof x=="number"});
+   h+='<div class="it"><div><b>'+name+'</b>'+(ing?'<div class="note">'+ing+'</div>':'')+'</div><div class="opts">';
+   if(c[3])pr.forEach(function(p,k){h+='<button class="sz" data-k="'+c[0]+'.'+ix+'.'+k+'">'+c[3][k]+'<small>'+p+'</small></button>'});
+   else h+='<button class="add" data-k="'+c[0]+'.'+ix+'.0">+ '+pr[0]+' '+t(UI.cur)+'</button>';
+   h+='</div></div>';
+  });
+  return h+'</section>';
+ }).join("");
+ bar();
+}
+function info(k){
+ var p=k.split("."),c=C.filter(function(x){return x[0]==p[0]})[0],it=c[4][+p[1]],pr=it.slice(1).filter(function(x){return typeof x=="number"});
+ return{n:it[0]+(c[3]?" ("+c[3][+p[2]]+")":""),p:pr[+p[2]]};
+}
+function msg(){var m=t(UI.hello)+"\n";for(var k in cart){var i=info(k);m+="• "+i.n+" × "+cart[k]+" = "+i.p*cart[k]+"\n"}if(DZ[zi][2])m+="\n"+t(UI.dlv)+" ("+DZ[zi][L=="ar"?0:1]+"): "+DZ[zi][2]+" "+t(UI.cur);else m+="\n"+DZ[zi][L=="ar"?0:1];m+="\n"+t(UI.total)+": "+(tot()[0]+DZ[zi][2])+" "+t(UI.cur);if(nm.trim())m+="\n"+t(UI.name)+": "+nm.trim();if(ad.trim())m+="\n"+t(UI.addr)+": "+ad.trim();if(ph.trim())m+="\n"+t(UI.ph)+": "+ph.trim();return m}
+function wa(){return "https://wa.me/"+PHONE+"?text="+encodeURIComponent(msg())}
+function tot(){var s=0,n=0;for(var k in cart){s+=info(k).p*cart[k];n+=cart[k]}return[s,n]}
+function bar(){
+ var r=tot();$("cnt").textContent=r[1]?r[1]+" "+t(UI.items)+" · "+r[0]+" "+t(UI.cur):t(UI.empty);
+ $("open").textContent=t(UI.cart);
+ document.querySelectorAll("#menu [data-k]").forEach(function(b){var q=cart[b.dataset.k],i=b.querySelector(".bd");if(q){if(!i){i=document.createElement("i");i.className="bd";b.appendChild(i)}i.textContent=q}else if(i)i.remove()});
+}
+function sheet(){
+ var r=tot(),h="";
+ if(!r[1])h='<p>'+t(UI.empty)+'</p>';
+ else{
+  for(var k in cart){var i=info(k);h+='<div class="row"><span>'+i.n+'<br><small>'+i.p+' '+t(UI.cur)+'</small></span><span class="q"><button data-d="-1" data-k="'+k+'">−</button><input class="qn" type="number" inputmode="numeric" min="0" data-q="'+k+'" value="'+cart[k]+'"><button data-d="1" data-k="'+k+'">+</button></span></div>'}
+  h+='<label class="note">'+t(UI.zone)+'</label><select id="zone">'+DZ.map(function(z,j){return '<option value="'+j+'"'+(j==zi?' selected':'')+'>'+z[L=="ar"?0:1]+(z[2]?' – '+z[2]+' '+t(UI.cur):'')+'</option>'}).join("")+'</select><div class="tot"><span>'+t(UI.total)+'</span><span>'+(r[0]+DZ[zi][2])+' '+t(UI.cur)+'</span></div><label class="lb" for="who">'+t(UI.name)+'</label><input id="who" value="'+esc(nm)+'"><label class="lb" for="adr">'+t(UI.addr)+'</label><input id="adr" value="'+esc(ad)+'"><label class="lb" for="ph">'+t(UI.ph)+'</label><input id="ph" type="tel" inputmode="tel" value="'+esc(ph)+'"><br><a id="send" target="_blank" rel="noopener" href="'+wa()+'">'+t(UI.send)+'</a><button id="cp" class="add" style="margin-top:8px;width:100%">'+(L=="ar"?"نسخ الطلب":"Copy order")+'</button><textarea id="ta" readonly hidden rows="6" style="width:100%;margin-top:8px"></textarea><button id="clr">'+t(UI.clr)+'</button>';
+ }
+ h+='<br><button id="x" class="add">'+t(UI.close)+'</button>';
+ $("box").innerHTML=h;$("sheet").classList.add("on");
+}
+document.addEventListener("click",function(e){
+ var b=e.target.closest("button");if(!b){if(e.target.id=="sheet")$("sheet").classList.remove("on");return}
+ if(b.dataset.go){$("s-"+b.dataset.go).scrollIntoView({behavior:"smooth"});return}
+ if(b.dataset.d){var k=b.dataset.k;cart[k]+=+b.dataset.d;if(cart[k]<1)delete cart[k];bar();sheet();return}
+ if(b.dataset.k){cart[b.dataset.k]=(cart[b.dataset.k]||0)+1;bar();return}
+ if(b.id=="lang"){L=L=="ar"?"en":"ar";render();return}
+ if(b.id=="open")sheet();
+ if(b.id=="x")$("sheet").classList.remove("on");
+ if(b.id=="clr"){cart={};bar();sheet()}
+ if(b.id=="send"){
+  var m=t(UI.hello)+"\n";
+  for(var k in cart){var i=info(k);m+="• "+i.n+" × "+cart[k]+" = "+i.p*cart[k]+"\n"}
+  m+="\n"+t(UI.total)+": "+tot()[0]+" "+t(UI.cur);
+  var w=$("who").value.trim();if(w)m+="\n"+w;
+  window.open("https://wa.me/"+PHONE+"?text="+encodeURIComponent(m),"_blank");
+ }
+});
+document.addEventListener("change",function(e){if(e.target.id=="zone"){zi=+e.target.value;sheet();return}var q=e.target.dataset.q;if(q){var n=parseInt(e.target.value,10);if(n>0)cart[q]=n;else delete cart[q];bar();sheet()}});
+document.addEventListener("input",function(e){if(e.target.id=="who"||e.target.id=="adr"||e.target.id=="ph"){nm=$("who").value;ad=$("adr").value;ph=$("ph").value;$("send").href=wa()}});
+document.addEventListener("click",function(e){if(e.target.id=="cp"){var m=msg(),ta=$("ta");ta.hidden=false;ta.value=m;ta.select();try{navigator.clipboard.writeText(m)}catch(x){}}});
+document.addEventListener("focusin",function(e){if(e.target.dataset.q)e.target.select()});
+render();
+</script>
+</body>
+</html>
